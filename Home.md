@@ -14,3 +14,9 @@ https://docs.google.com/spreadsheets/d/1nqFmSVeI2_Wef7J-9-uzlLRfAswlhbqIIPgTQqo2
 
 ## **중간 ppt**
 https://www.canva.com/design/DAGlVeEDv5A/eMKr0lO-yhJzyS4F76yy5g/edit
+
+
+[햄리.pdf](https://github.com/user-attachments/files/19861353/default.pdf)
+
+
+
