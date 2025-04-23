@@ -11,3 +11,6 @@ https://docs.google.com/spreadsheets/d/1nqFmSVeI2_Wef7J-9-uzlLRfAswlhbqIIPgTQqo2
 ## **프로젝트 진행**
 - [1주차: 프로젝트 기획 및 세부사항 조정](https://github.com/dlsdud01/2025_Graduate_Project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 - [2주차: 프로젝트 하드웨어 구성](https://github.com/dlsdud01/2025_Graduate_Project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%84%B1%ED%92%88)
+
+## **중간 ppt**
+https://www.canva.com/design/DAGlVeEDv5A/eMKr0lO-yhJzyS4F76yy5g/edit
