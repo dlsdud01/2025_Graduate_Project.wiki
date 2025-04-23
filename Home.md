@@ -15,10 +15,10 @@
 - [중간 진행 보고서](https://github.com/dlsdud01/2025_Graduate_Project/wiki/%EC%A4%91%EA%B0%84-%EC%A7%84%ED%96%89%EC%83%81%ED%99%A9)
 
 ## **중간 발표ppt**
-https://www.canva.com/design/DAGlVeEDv5A/eMKr0lO-yhJzyS4F76yy5g/edit
+-  https://www.canva.com/design/DAGlVeEDv5A/eMKr0lO-yhJzyS4F76yy5g/edit
 
 
-[햄리.pdf](https://github.com/user-attachments/files/19861353/default.pdf)
+- [햄리.pdf](https://github.com/user-attachments/files/19861353/default.pdf)
 
 
 
