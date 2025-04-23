@@ -11,7 +11,7 @@
 
 ## **기능명세서**
 - [기능명세서](https://github.com/dlsdud01/2025_Graduate_Project/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8%EC%84%9C)
-## 기획서**
+## **기획서**
 - [프로젝트 기획서 및 세부사항](https://github.com/dlsdud01/2025_Graduate_Project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
 
