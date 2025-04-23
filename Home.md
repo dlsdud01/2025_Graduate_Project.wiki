@@ -11,7 +11,7 @@ https://docs.google.com/spreadsheets/d/1nqFmSVeI2_Wef7J-9-uzlLRfAswlhbqIIPgTQqo2
 ## **프로젝트 진행**
 - [프로젝트 기획 및 세부사항 조정](https://github.com/dlsdud01/2025_Graduate_Project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 - [프로젝트 하드웨어 구성](https://github.com/dlsdud01/2025_Graduate_Project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%84%B1%ED%92%88)
-- [온습도 제어]https://github.com/dlsdud01/2025_Graduate_Project/wiki/%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC-%ED%8C%8C%EC%9D%B4-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1-%EB%B0%8F-DH11%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-%EC%98%A8%EC%8A%B5%EB%8F%84-%EC%B8%A1%EC%A0%95%ED%95%98%EA%B8%B0
+- [온습도 제어](https://github.com/dlsdud01/2025_Graduate_Project/wiki/%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC-%ED%8C%8C%EC%9D%B4-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1-%EB%B0%8F-DH11%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-%EC%98%A8%EC%8A%B5%EB%8F%84-%EC%B8%A1%EC%A0%95%ED%95%98%EA%B8%B0)
 - [중간 진행 보고서](https://github.com/dlsdud01/2025_Graduate_Project/wiki/%EC%A4%91%EA%B0%84-%EC%A7%84%ED%96%89%EC%83%81%ED%99%A9)
 
 ## **중간 ppt**
