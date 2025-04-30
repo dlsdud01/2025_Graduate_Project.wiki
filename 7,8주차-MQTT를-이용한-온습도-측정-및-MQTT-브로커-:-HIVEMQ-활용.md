@@ -54,3 +54,39 @@ while True:
 ## 측정 결과
 * 1초마다 온습도 값을 읽어서 보여줌.
 
+
+
+***
+
+
+# 8주차 카메라 모듈을 이용한 MJPEG 스트리밍
+
+## 필요한 준비물
+1. 라즈베리파이 (모델에 상관없이)
+2. Raspberry Pi Camera Module 또는 USB 카메라
+
+## 카메라 설정
+
+## 아래 파일에 들어가서 설정 변경
+`/boot/firmware/config.txt`
+
+![스크린샷 2025-04-30 160818](https://github.com/user-attachments/assets/8118ca69-fbba-42bf-ae18-b0bc6f0b1d50)
+
+* Automatically load overlays for detected cameras
+위 항목에서 코드 수정하기.
+
+`camera_auto_detect=1`
+
+`gpu_mem=128`
+
+* 설정 변경하고 저장후 재부팅
+`sudo reboot`
+
+## 재부팅 후 카메라 테스트
+예시코드 작성하여 카메라 테스트 진행
+`libcamera-vid -t 10000 -o video.h264`
+
+
+## MJPEG 스트리밍 시작
+`mjpg_streamer -i "input_uvc.so -r 640x480 -f 30" -o "output_http.so -p 8080 -w /usr/local/www"
+`
