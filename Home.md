@@ -17,7 +17,7 @@
 
 ## **프로젝트 진행**
 
-- [프로젝트 하드웨어 구성](https://github.com/dlsdud01/2025_Graduate_Project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%84%B1%ED%92%88)
+- [프로젝트 하드웨어 구성(2025-03-26)](https://github.com/dlsdud01/2025_Graduate_Project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%84%B1%ED%92%88)
 
 - [중간 진행 보고서 (2025-04-16)](https://github.com/dlsdud01/2025_Graduate_Project/wiki/%EC%A4%91%EA%B0%84-%EC%A7%84%ED%96%89%EC%83%81%ED%99%A9(2025%E2%80%9004%E2%80%9016))
 - [진행 사항 보고서 (2025-04-23)](https://github.com/dlsdud01/2025_Graduate_Project/wiki/MQTT%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%98%A8%EC%8A%B5%EB%8F%84-%EC%B8%A1%EC%A0%95-%EB%B0%8F-MQTT-%EB%B8%8C%EB%A1%9C%EC%BB%A4-:-HIVEMQ-%ED%99%9C%EC%9A%A9(2025%E2%80%9004%E2%80%9023))
