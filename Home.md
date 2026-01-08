@@ -19,7 +19,7 @@
 
 - [프로젝트 하드웨어 구성 (2025-03-26)](https://github.com/dlsdud01/2025_Graduate_Project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%84%B1%ED%92%88)
 - [진행 상황  (2025-04-09)](https://github.com/dlsdud01/2025_Graduate_Project/wiki/%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9-%EB%B3%B4%EA%B3%A0%EC%84%9C-(2025%E2%80%9004%E2%80%9009))
-- [진행 상 (2025-04-16)](https://github.com/dlsdud01/2025_Graduate_Project/wiki/%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9-%EB%B3%B4%EA%B3%A0%EC%84%9C-(2025%E2%80%9004%E2%80%9016))
+- [진행 상황 (2025-04-16)](https://github.com/dlsdud01/2025_Graduate_Project/wiki/%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9-%EB%B3%B4%EA%B3%A0%EC%84%9C-(2025%E2%80%9004%E2%80%9016))
 - [진행 상황  (2025-04-23)](https://github.com/dlsdud01/2025_Graduate_Project/wiki/%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9-%EB%B3%B4%EA%B3%A0%EC%84%9C-(2025%E2%80%9004%E2%80%9023))
 - [진행 상황  (2025-05-14)](https://github.com/dlsdud01/2025_Graduate_Project/wiki/%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9-%EB%B3%B4%EA%B3%A0%EC%84%9C-(2025%E2%80%9005%E2%80%9014))
 - [진행 상황  (2025-05-21)](https://github.com/dlsdud01/2025_Graduate_Project/wiki/%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9-%EB%B3%B4%EA%B3%A0%EC%84%9C-(2025%E2%80%9005%E2%80%9021))
